@@ -1,0 +1,157 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9e3d9;
+    color: #39352f;
+    line-height: 1.7;
+}
+
+
+
+header {
+    background-color: #665b4e;
+    color: #f4eee5;
+    padding: 25px 8%;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 40px;
+    letter-spacing: 1px;
+    font-family:sans-serif;
+    color: #d6b995;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: #f4eee5;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d6b995;
+}
+
+
+.intro {
+    text-align: center;
+    padding: 65px 12%;
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(8px);
+}
+
+.intro p {
+    max-width: 700px;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+section {
+    padding: 40px 10%;
+}
+
+section h2 {
+    color: #665b4e;
+    margin-bottom: 22px;
+    font-size: 25px;
+    text-align: center;
+}
+
+
+
+.card {
+    background: rgba(255, 255, 255, 0.35);
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(65, 52, 38, 0.10);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(65, 52, 38, 0.18);
+}
+
+.card h3 {
+    color: #75634f;
+    margin-bottom: 8px;
+}
+
+.card ul {
+    padding-left: 22px;
+    margin-bottom: 15px;
+}
+
+
+
+
+.skills-container {
+    display: flex;
+    gap: 20px;
+}
+
+.skills-container .card {
+    flex: 1;
+}
+
+
+
+
+.card a {
+    color: #806648;
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .intro {
+        padding: 45px 7%;
+    }
+
+    section {
+        padding: 30px 7%;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+
+    .skills-container {
+        flex-direction: column;
+    }
+
+}
